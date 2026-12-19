@@ -1,18 +1,25 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Sagun | Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <div class="loader" id="loader"><span>Hello, welcome</span><b id="count">0</b></div>
+    <div class="progress" id="progress"></div>
+    <div class="cursor" id="cursor"></div>
+    <div class="ring" id="ring"></div>
+
     <nav>
-        <h2>MyPortfolio.</h2>
+        <h2>Sagun<i>.</i></h2>
         <ul>
             <li><a href="#home">Home</a></li>
+            <li><a href="#work">Work</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -20,37 +27,80 @@
     </nav>
 
     <section id="home" class="hero">
-        <h1>Hello, I'm a <span>Web Developer</span></h1>
-        <p>I create beautiful and responsive websites.</p>
-        <button onclick="showMessage()">Hire Me</button>
-    </section>
-
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am a passionate web developer who loves
-            creating websites and learning new technologies.
-        </p>
-    </section>
-
-    <section id="skills">
-        <h2>My Skills</h2>
-        <div class="skills">
-            <div>HTML</div>
-            <div>CSS</div>
-            <div>JavaScript</div>
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <p class="hi">Hello, I’m Sagun.</p>
+        <h1 id="headline">
+            <span class="row">I design &amp; build</span>
+            <span class="row alt">lovely</span>
+            <span class="row">websites.</span>
+        </h1>
+        <p class="sub">I’m a web developer who makes responsive, smooth and friendly websites.</p>
+        <div>
+            <a href="#contact" class="btn magnetic" id="hire">Hire me</a>
+            <a href="#work" class="btn ghost magnetic">See my work</a>
         </div>
     </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: yourname@gmail.com</p>
+    <div class="marquee" aria-hidden="true">
+        <div class="track" id="track">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GSAP</span><span>Responsive</span><span>React</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GSAP</span><span>Responsive</span><span>React</span>
+        </div>
+    </div>
+
+    <section id="work" class="work">
+        <h3 class="title">Selected work</h3>
+        <a href="#contact"><h4>Shop landing page</h4><span>HTML, CSS, JS</span></a>
+        <a href="#contact"><h4>Weather dashboard</h4><span>JavaScript, API</span></a>
+        <a href="#contact"><h4>Task manager app</h4><span>React</span></a>
+        <a href="#contact"><h4>Animated resume</h4><span>GSAP</span></a>
+    </section>
+
+    <section id="about" class="about">
+        <div>
+            <h3 class="title">About me</h3>
+            <p>
+                I’m Sagun, a passionate web developer who loves creating websites
+                and learning new technologies. I care about clean code, smooth
+                interactions and pages that feel good on every screen.
+            </p>
+        </div>
+        <div class="stats">
+            <div><b data-n="20">0</b><span>Projects built</span></div>
+            <div><b data-n="3">0</b><span>Years learning</span></div>
+            <div><b data-n="10">0</b><span>Happy clients</span></div>
+            <div><b data-n="100">0</b><span>% responsive</span></div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h3 class="title">My skills</h3>
+        <div class="skills">
+            <div class="skill"><h4>HTML</h4><div class="bar"><i style="--w:92%"></i></div><small>92%</small></div>
+            <div class="skill"><h4>CSS</h4><div class="bar"><i style="--w:88%"></i></div><small>88%</small></div>
+            <div class="skill"><h4>JavaScript</h4><div class="bar"><i style="--w:80%"></i></div><small>80%</small></div>
+            <div class="skill"><h4>GSAP</h4><div class="bar"><i style="--w:70%"></i></div><small>70%</small></div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h3 class="title">Let’s work together.</h3>
+        <a class="mail magnetic" href="mailto:sagun@gmail.com">sagun@gmail.com</a>
+        <div class="socials">
+            <a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">Instagram</a>
+        </div>
     </section>
 
     <footer>
-        <p>© 2026 My Portfolio | Made with ❤️</p>
+        <span>© 2026 Sagun</span>
+        <span>Made with 💖</span>
     </footer>
 
+    <div class="toast" id="toast"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="app.js"></script>
 </body>
 </html>
